@@ -118,13 +118,6 @@ PawPal/
 
 Push notifications, veterinary appointment booking improvements, offline support, GPS-based adoption discovery, weight trend charts and multilingual support.
 
-## Project Team
-
-| Name | Roll Number |
-| --- | --- |
-| Rupesh Rao | MCA25092 |
-| Ramchandran Yadav | MCA25091 |
-| Prerna Panda | MCA25089 |
 
 **Project Guide:** Prof. Pankaj Raibagkar  
 **Institution:** SIES College of Management Studies, Nerul, Navi Mumbai
